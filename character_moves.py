@@ -44,22 +44,34 @@ def move_rectangle():
 
 
 def move_triangle_base():
+    for x in range(50,750, 5):
+        draw_boy(x,90)
     pass
 
 
 def move_triangle_left():
+    y = 440
+    for x in range(400, 50, -5):
+        y = y - 5
+        print(y)
+        draw_boy(x,y)
     pass
 
 
 def move_triangle_right():
+    y = 90
+    for x in range(750, 400, -5):
+        y = y + 5
+        draw_boy(x, y)
+        print(y)
     pass
 
 
 def move_triangle():
     print("Moving triangle")
     move_triangle_base()
-    move_triangle_left()
     move_triangle_right()
+    move_triangle_left()
     pass
 
 
@@ -80,9 +92,9 @@ def draw_boy(x: float, y: float):
 
 
 while True:
-    move_rectangle()
+    # move_rectangle()
     move_triangle()
-    move_circle()
+    # move_circle()
     break
 
 
