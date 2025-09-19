@@ -36,15 +36,30 @@ def move_left():
 
 def move_rectangle():
     print("Moving rectangle")
-    # move_top()
-    # move_right()
-    # move_bottom()
+    move_bottom()
+    move_right()
+    move_top()
     move_left()    
+    pass
+
+
+def move_triangle_base():
+    pass
+
+
+def move_triangle_left():
+    pass
+
+
+def move_triangle_right():
     pass
 
 
 def move_triangle():
     print("Moving triangle")
+    move_triangle_base()
+    move_triangle_left()
+    move_triangle_right()
     pass
 
 
